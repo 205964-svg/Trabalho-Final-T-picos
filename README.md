@@ -44,3 +44,9 @@ Os testes utilizam: Jest e Supertest
 Front-end: Executar: "cd frontend" e "npx cypress open"
 
 Os testes utilizam: Cypress
+
+
+Usuário: gabriel@email.com
+Senha: 123456
+
+Sistema sem cadastro de usuário, apenas validação e login
